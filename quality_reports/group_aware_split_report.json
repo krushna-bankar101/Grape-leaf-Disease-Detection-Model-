@@ -1,0 +1,63 @@
+{
+  "timestamp": "20261208_014303",
+  "random_seed": 42,
+  "backup": "C:\\Users\\krush\\Desktop\\FinalProject\\datasets\\processed_backup_20261208_014303",
+  "image_count": 6455,
+  "known_leaf_groups": 910,
+  "cross_split_known_leaf_groups": 0,
+  "cross_split_sha256_duplicates": 0,
+  "unmatched_or_unresolved_images": 2816,
+  "splits": {
+    "train": {
+      "images": 4509,
+      "groups": 2605,
+      "classes": {
+        "Bacterial_Leaf_Spot": 70,
+        "Black_Rot": 824,
+        "Downy_Mildew": 676,
+        "Esca": 967,
+        "Healthy": 944,
+        "Leaf_Blight": 748,
+        "Powdery_Mildew": 280
+      },
+      "sources": {
+        "NGLD": 1675,
+        "PlantVillage": 2834
+      }
+    },
+    "validation": {
+      "images": 975,
+      "groups": 561,
+      "classes": {
+        "Bacterial_Leaf_Spot": 15,
+        "Black_Rot": 180,
+        "Downy_Mildew": 145,
+        "Esca": 208,
+        "Healthy": 203,
+        "Leaf_Blight": 164,
+        "Powdery_Mildew": 60
+      },
+      "sources": {
+        "NGLD": 359,
+        "PlantVillage": 616
+      }
+    },
+    "test": {
+      "images": 971,
+      "groups": 560,
+      "classes": {
+        "Bacterial_Leaf_Spot": 15,
+        "Black_Rot": 176,
+        "Downy_Mildew": 145,
+        "Esca": 208,
+        "Healthy": 203,
+        "Leaf_Blight": 164,
+        "Powdery_Mildew": 60
+      },
+      "sources": {
+        "NGLD": 359,
+        "PlantVillage": 612
+      }
+    }
+  }
+}

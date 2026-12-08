@@ -1,0 +1,8 @@
+torch==2.4.1
+torchvision==0.19.1
+torch-directml==0.2.5.dev240914
+numpy==2.4.6
+pandas==3.1.2
+Pillow==13.0.0
+scikit-learn==1.9.1
+opencv-python==4.13.0.90
